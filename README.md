@@ -10,6 +10,10 @@ src/     C source files
 
 ## Source files
 
+extentsource.2or.c : extracting entries with specified words in source organism fiels.  
+
+
+
 adapt-t.log.c : conducting two-tailed test for natural selection
 
 adapt-t.log.negcor.c : conducting correction for multiple testing of negative selection
@@ -52,6 +56,10 @@ transframe1.1.c : translating nucleotide sequences into amino acid sequences bas
 
 ## Compilation
 
+gcc extentsource.2or.c -lm -o extentsource.2or
+
+
+
 gcc adapt-t.log.c -lm -o adapt-t.log
 
 gcc adapt-t.log.negcor.c -lm -o adapt-t.log.negcor
@@ -85,6 +93,10 @@ gcc takeseq.fas.1.c -lm -o takeseq.fas.1
 gcc transframe1.1.c -lm -o transframe1.1
 
 ## Example
+
+extentsource.2or alphainfluenzavirus influenzaavirus ddbj142.dat > iav.dat
+
+
 
 adapt-t.log h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0.adt
 
