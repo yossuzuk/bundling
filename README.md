@@ -14,11 +14,30 @@ extentsource.2or.c : extracting entries with specified words in source organism 
 
 extverlen.1.c : extracting versions of entries containing specified or greater number of nucleotide sites
 
-extentver.nomemory.1.c : extracting entries with specified verions
+extentver.nomemory.1.c : extracting entries with specified versions
 
 extseq.1.c : extracting sequences from entries
 
 elimseqfasstrangenuc.1.c : eliminating sequences with ambiguous nucleotides
+
+extentver.nomemory.fas.1.c : extracting entries with specified versions in fasta file
+
+extseq.str.iso.1.c : extracting sequences with strain and isolate names from entries
+
+classifiavblastx.1.c : classifying iav sequences into segments
+
+elimseqfasterminal.1.c : eliminating sequences without specified terminal sequences
+
+
+
+
+
+
+
+
+
+
+
 
 
 adapt-t.log.c : conducting two-tailed test for natural selection
@@ -73,6 +92,20 @@ gcc extseq.1.c -lm -o extseq.1
 
 gcc elimseqfasstrangenuc.1.c -lm -o elimseqfasstrangenuc.1
 
+gcc extentver.nomemory.fas.1.c -lm -o extentver.nomemory.fas.1
+
+gcc extseq.str.iso.1.c -lm -o extseq.str.iso.1
+
+gcc classifiavblastx.1.c -lm -o classifiavblastx.1
+
+gcc elimseqfasterminal.1.c -lm -o elimseqfasterminal.1
+
+
+
+
+
+
+
 
 
 
@@ -119,6 +152,22 @@ extentver.nomemory.1 iav.dat iav.len.800 > iav.800.dat
 extseq.1 iav.800.dat > iav.800.seq
 
 elimseqfasstrangenuc.1 iav.800.seq 0.0 > iav.800.nostr.seq
+
+extentver.nomemory.fas.1 iav.800.dat iav.800.nostr.seq > iav.800.nostr.dat
+
+extseq.str.iso.1 iav.800.nostr.dat > iav.800.nostr.str.iso.seq
+
+classifiavblastx.1 iav.800.nostr.str.iso.seq > iav.800.nostr.str.iso.seg.1456379.seq
+
+elimseqfasterminal.1 iav.800.nostr.str.iso.seg.1456379.seq agc act > iav.800.nostr.str.iso.seg.agc.act.seq
+
+
+
+
+
+
+
+
 
 
 adapt-t.log h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0.adt
