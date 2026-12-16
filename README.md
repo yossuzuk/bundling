@@ -10,197 +10,105 @@ src/     C source files
 
 ## Source files
 
-extentsource.2or.c : extracting entries with specified words in source organism fiels
-
-extverlen.1.c : extracting versions of entries containing specified or greater number of nucleotide sites
-
-extentver.nomemory.1.c : extracting entries with specified versions
-
-extseq.1.c : extracting sequences from entries
-
-elimseqfasstrangenuc.1.c : eliminating sequences with ambiguous nucleotides
-
-extentver.nomemory.fas.1.c : extracting entries with specified versions in fasta file
-
-extseq.str.iso.1.c : extracting sequences with strain and isolate names from entries
+classifiavacc.1.c : classifying sequences according to strain and isolate names
 
 classifiavblastx.1.c : classifying iav sequences into segments
 
-elimseqfasterminal.1.c : eliminating sequences without specified terminal sequences
+coevo.ug-x.1gr.bat3.nogap.bound.1.c : identifying co-evolving pairs of complementary nucleotide sequence regions within non-conventional iavs
 
-classifiavacc.1.c : classifying sequences according to strain and isolate names
+coevo.ug-x.1gr.nonbat4486.nogap.bound.1.c : identifying co-evolving pairs of complementary nucleotide sequence regions within conventional iavs
+
+coevo.ug-x.2gr.bet.4486.3.bound.1.c : identifying co-evolving pairs of complementary nucleotide sequence regions between conventional and non-conventional iavs
+
+combsegseqcsv.1.c : combining sequencies all segments
 
 elimnotallsegcsv.1.c : eliminating iav without sequences for all segments
 
+elimredunseqstraincomb.1.c : eliminating iav having the same entire genomic sequence with another iav
 
+elimseqfasstrangenuc.1.c : eliminating sequences with ambiguous nucleotides
 
+elimseqfasterminal.1.c : eliminating sequences without specified terminal sequences
 
+extentsource.2or.c : extracting entries with specified words in source organism fiels
 
+extentver.nomemory.1.c : extracting entries with specified versions
 
+extentver.nomemory.fas.1.c : extracting entries with specified versions in fasta file
 
+extseq.1.c : extracting sequences from entries
 
+extseq.str.iso.1.c : extracting sequences with strain and isolate names from entries
 
-adapt-t.log.c : conducting two-tailed test for natural selection
-
-adapt-t.log.negcor.c : conducting correction for multiple testing of negative selection
-
-adapt-t.log.oneneg.c : conducting one-tailed test for negative selection
-
-adapt-t.log.poscor.c : conducting correction for multiple testing of positive selection
-
-ancseqpamp.1.c : inferring ancestral sequence at each interior node using pamp in paml
-
-ngssitefreq.1.c : counting n-linked glycosylation sites starting at each position
-
-ngssitefreq162.1.c : counting n-linked glycosylation sites at positions 162-164
-
-noredunfafsta.1.c : eliminating redundant sequences
-
-nwktooyako.2.c : changing the format of phylogenetic tree
-
-obsaa.thresh.1.c : making the list of amino acids observed with proprtion higher than threshold value at each site
-
-sbsnoanc.1-1.allb.c : computing ss, sn, cs, and cn at each codon site without inferring ancesltral sequences
-
-sbsnoanc.2-1.c : computing ss, sn, cs, and cn at each codon site without inferring ancesltral sequences
-
-sbsnoanc.h : computing ss, sn, cs, and cn at each codon site without inferring ancesltral sequences
-
-sbsnoanc.negcon.1-1.allb.c : computing ss, sn, cs, and cn at each codon site without inferring ancesltral sequences for conservative detection of negative selection
-
-sbsnoanc.poscon.1-1.allb.c : computing ss, sn, cs, and cn at each codon site without inferring ancesltral sequences for conservative detection of positive selection
-
-sbsstr.1-5.allb.c : computing ss, sn, cs, and cn at each codon site with inferring ancesltral sequences
-
-sbsstr.2-5.c : computing ss, sn, cs, and cn at each codon site with inferring ancesltral sequences
-
-sbsstr.h : computing ss, sn, cs, and cn at each codon site with inferring ancesltral sequences
-
-takeseq.fas.1.c : changing the format of alignment
-
-transframe1.1.c : translating nucleotide sequences into amino acid sequences based on standard genetic code
+extverlen.1.c : extracting versions of entries containing specified or greater number of nucleotide sites
 
 ## Compilation
 
-gcc extentsource.2or.c -lm -o extentsource.2or
-
-gcc extverlen.1.c -lm -o extverlen.1
-
-gcc extentver.nomemory.1.c -lm -o extentver.nomemory.1
-
-gcc extseq.1.c -lm -o extseq.1
-
-gcc elimseqfasstrangenuc.1.c -lm -o elimseqfasstrangenuc.1
-
-gcc extentver.nomemory.fas.1.c -lm -o extentver.nomemory.fas.1
-
-gcc extseq.str.iso.1.c -lm -o extseq.str.iso.1
+gcc classifiavacc.1.c -lm -o classifiavacc.1
 
 gcc classifiavblastx.1.c -lm -o classifiavblastx.1
 
-gcc elimseqfasterminal.1.c -lm -o elimseqfasterminal.1
+gcc coevo.ug-x.1gr.bat3.nogap.bound.1.c -lm -o coevo.ug-x.1gr.bat3.nogap.bound.1
 
-gcc classifiavacc.1.c -lm -o classifiavacc.1
+gcc coevo.ug-x.1gr.nonbat4486.nogap.bound.1.c -lm -o coevo.ug-x.1gr.nonbat4486.nogap.bound.1
+
+gcc coevo.ug-x.2gr.bet.4486.3.bound.1.c -lm -o coevo.ug-x.2gr.bet.4486.3.bound.1
+
+gcc combsegseqcsv.1.c -lm -o combsegseqcsv.1
 
 gcc elimnotallsegcsv.1.c -lm -o elimnotallsegcsv.1
 
+gcc elimredunseqstraincomb.1.c -lm -o elimredunseqstraincomb.1
 
+gcc elimseqfasstrangenuc.1.c -lm -o elimseqfasstrangenuc.1
 
+gcc elimseqfasterminal.1.c -lm -o elimseqfasterminal.1
 
+gcc extentsource.2or.c -lm -o extentsource.2or
 
+gcc extentver.nomemory.1.c -lm -o extentver.nomemory.1
 
-gcc adapt-t.log.c -lm -o adapt-t.log
+gcc extentver.nomemory.fas.1.c -lm -o extentver.nomemory.fas.1
 
-gcc adapt-t.log.negcor.c -lm -o adapt-t.log.negcor
+gcc extseq.1.c -lm -o extseq.1
 
-gcc adapt-t.log.oneneg.c -lm -o adapt-t.log.oneneg
+gcc extverlen.1.c -lm -o extverlen.1
 
-gcc adapt-t.log.poscor.c -lm -o adapt-t.log.poscor
-
-gcc ancseqpamp.1.c -lm -o ancseqpamp.1
-
-gcc ngssitefreq.1.c -lm -o ngssitefreq.1
-
-gcc ngssitefreq162.1.c -lm -o ngssitefreq162.1
-
-gcc noredunfafsta.1.c -lm -o noredunfasta.1
-
-gcc nwktooyako.2.c -lm -o nwktooyako.2
-
-gcc obsaa.thresh.1.c -lm -o obsaa.thresh.1
-
-gcc sbsnoanc.1-1.allb.c -lm sbsnoanc.2-1.c -lm -o sbsnoanc.1.allb
-
-gcc sbsnoanc.negcon.1-1.allb.c -lm sbsnoanc.2-1.c -lm -o sbsnoanc.negcon.1.allb
-
-gcc sbsnoanc.poscon.1-1.allb.c -lm sbsnoanc.2-1.c -lm -o sbsnoanc.poscon.1.allb
-
-gcc sbsstr.1-5.allb.c -lm sbsstr.2-5.c -lm -o sbsstr.5.allb
-
-gcc takeseq.fas.1.c -lm -o takeseq.fas.1
-
-gcc transframe1.1.c -lm -o transframe1.1
+gcc extseq.str.iso.1.c -lm -o extseq.str.iso.1
 
 ## Example
 
-extentsource.2or alphainfluenzavirus influenzaavirus ddbj142.dat > iav.dat
-
-extverlen.1 iav.dat 800 > iav.len.800
-
-extentver.nomemory.1 iav.dat iav.len.800 > iav.800.dat
-
-extseq.1 iav.800.dat > iav.800.seq
-
-elimseqfasstrangenuc.1 iav.800.seq 0.0 > iav.800.nostr.seq
-
-extentver.nomemory.fas.1 iav.800.dat iav.800.nostr.seq > iav.800.nostr.dat
-
-extseq.str.iso.1 iav.800.nostr.dat > iav.800.nostr.str.iso.seq
+classifiavacc.1 iav.800.nostr.str.iso.seg.agc.act.seq > iav.800.classifiavacc.23791.csv
 
 classifiavblastx.1 iav.800.nostr.str.iso.seq > iav.800.nostr.str.iso.seg.1456379.seq
 
-elimseqfasterminal.1 iav.800.nostr.str.iso.seg.1456379.seq agc act > iav.800.nostr.str.iso.seg.agc.act.seq
+coevo.ug-x.1gr.bat3.nogap.bound.1 pb2.4489.w pb1.4489.w pa.4489.w ha.4489.w np.4489.w na.4489.w m.4489.w ns.4489.w 1 1 0.0 > coevo.ug-x.1gr.bat3.nogap.bound.1.1.0.0
 
-classifiavacc.1 iav.800.nostr.str.iso.seg.agc.act.seq > iav.800.classifiavacc.23791.csv
+coevo.ug-x.1gr.nonbat4486.nogap.bound.1 pb2.4489.w pb1.4489.w pa.4489.w ha.4489.w np.4489.w na.4489.w m.4489.w ns.4489.w 1 1 0.0 > coevo.ug-x.1gr.nonbat4486.nogap.bound.1.1.0.0
+
+coevo.ug-x.2gr.bet.4486.3.bound.1 pb2.4489.w pb1.4489.w pa.4489.w ha.4489.w np.4489.w na.4489.w m.4489.w ns.4489.w 1 1 0.0 4486 4486.0 3.0 > coevo.ug-x.2gr.bet.4486.3.bound.1.1.0.0
+
+combsegseqcsv.1 iav.800.nostr.str.iso.seg.agc.act.allseg.7509.seq iav.800.classifiavacc.allseg.csv 5 8 11 14 17 20 23 26 > iav.800.nostr.str.iso.seg.agc.act.allseg.7509.comb.seq
 
 elimnotallsegcsv.1 iav.800.classifiavacc.23791.csv > iav.800.classifiavacc.allseg.csv
 
+elimredunseqstraincomb.1 iav.800.nostr.str.iso.seg.agc.act.allseg.7509.comb.seq iav.800.classifiavacc.allseg.csv 5 8 11 14 17 20 23 26 > iav.800.classifiavacc.allseg.comb.noredun.csv
 
+elimseqfasstrangenuc.1 iav.800.seq 0.0 > iav.800.nostr.seq
 
+elimseqfasterminal.1 iav.800.nostr.str.iso.seg.1456379.seq agc act > iav.800.nostr.str.iso.seg.agc.act.seq
 
+extentsource.2or alphainfluenzavirus influenzaavirus ddbj142.dat > iav.dat
 
+extentver.nomemory.1 iav.dat iav.len.800 > iav.800.dat
 
-adapt-t.log h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0.adt
+extentver.nomemory.fas.1 iav.800.dat iav.800.nostr.seq > iav.800.nostr.dat
 
-adapt-t.log.negcor h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0.negcor
+extseq.1 iav.800.dat > iav.800.seq
 
-adapt-t.log.oneneg h1.19949.sbsnoanc.1.allb.ml.0.0.5.0 > h1.19949.sbsnoanc.1.allb.ml.0.0.5.0.adt.on
+extverlen.1 iav.dat 800 > iav.len.800
 
-adapt-t.log.poscor h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0.poscor
-
-ancseqpamp.1 h1.19949.gtrgi.ml.acc.oyako seqfile AF112741.1 > h1.gtrgi.ml.acc.ancseqpamp
-
-ngssitefreq.1 2008.orf > 2008.ngs
-
-ngssitefreq162.1 2008.orf > 2008.ngs.162
-
-noredunfasta.1 h1.37433+1.orf > h1.19949+1.orf
-
-nwktooyako.2 h1.19949+1.gtrgi.ml.acc.nwk > h1.19949+1.gtrgi.ml.acc.oyako
-
-obsaa.thresh.1 h1.19949.orf 0.0 > h1.19949.obsaa.0.0
-
-sbsnoanc.1.allb h1.19949.orf.tk h1.19949+1.gtrgi.ml.acc.oyako h1.19949.obsaa.-0.1 5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0
-
-sbsnoanc.negcon.1.allb h1.19949.orf.tk h1.19949+1.gtrgi.ml.acc.oyako h1.19949.obsaa.-0.1 5.0 > h1.19949.sbsnoanc.negcon.1.allb.ml.-0.1.5.0
-
-sbsnoanc.poscon.1.allb h1.19949.orf.tk h1.19949+1.gtrgi.ml.acc.oyako h1.19949.obsaa.-0.1 5.0 > h1.19949.sbsnoanc.poscon.1.allb.ml.-0.1.5.0
-
-sbsstr.5.allb h1.gtrgi.ml.acc.ancseqpamp h1.19949+1.gtrgi.ml.acc.oyako h1.19949.obsaa.-0.1 5.0 > h1.19949.sbsstr.5.allb.ml.-0.1.5.0
-
-takeseq.fas.1 h1.19949+1.orf > h1.19949+1.orf.tk
-
-transframe1.1 h1.37433.orf > h1.37433.aa
+extseq.str.iso.1 iav.800.nostr.dat > iav.800.nostr.str.iso.seq
 
 ## Data
 
