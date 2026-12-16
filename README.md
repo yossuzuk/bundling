@@ -28,9 +28,9 @@ classifiavblastx.1.c : classifying iav sequences into segments
 
 elimseqfasterminal.1.c : eliminating sequences without specified terminal sequences
 
+classifiavacc.1.c : classifying sequences according to strain and isolate names
 
-
-
+elimnotallsegcsv.1.c : eliminating iav without sequences for all segments
 
 
 
@@ -100,9 +100,9 @@ gcc classifiavblastx.1.c -lm -o classifiavblastx.1
 
 gcc elimseqfasterminal.1.c -lm -o elimseqfasterminal.1
 
+gcc classifiavacc.1.c -lm -o classifiavacc.1
 
-
-
+gcc elimnotallsegcsv.1.c -lm -o elimnotallsegcsv.1
 
 
 
@@ -161,9 +161,9 @@ classifiavblastx.1 iav.800.nostr.str.iso.seq > iav.800.nostr.str.iso.seg.1456379
 
 elimseqfasterminal.1 iav.800.nostr.str.iso.seg.1456379.seq agc act > iav.800.nostr.str.iso.seg.agc.act.seq
 
+classifiavacc.1 iav.800.nostr.str.iso.seg.agc.act.seq > iav.800.classifiavacc.23791.csv
 
-
-
+elimnotallsegcsv.1 iav.800.classifiavacc.23791.csv > iav.800.classifiavacc.allseg.csv
 
 
 
