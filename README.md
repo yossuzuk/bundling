@@ -10,8 +10,15 @@ src/     C source files
 
 ## Source files
 
-extentsource.2or.c : extracting entries with specified words in source organism fiels.  
+extentsource.2or.c : extracting entries with specified words in source organism fiels
 
+extverlen.1.c : extracting versions of entries containing specified or greater number of nucleotide sites
+
+extentver.nomemory.1.c : extracting entries with specified verions
+
+extseq.1.c : extracting sequences from entries
+
+elimseqfasstrangenuc.1.c : eliminating sequences with ambiguous nucleotides
 
 
 adapt-t.log.c : conducting two-tailed test for natural selection
@@ -58,6 +65,15 @@ transframe1.1.c : translating nucleotide sequences into amino acid sequences bas
 
 gcc extentsource.2or.c -lm -o extentsource.2or
 
+gcc extverlen.1.c -lm -o extverlen.1
+
+gcc extentver.nomemory.1.c -lm -o extentver.nomemory.1
+
+gcc extseq.1.c -lm -o extseq.1
+
+gcc elimseqfasstrangenuc.1.c -lm -o elimseqfasstrangenuc.1
+
+
 
 
 gcc adapt-t.log.c -lm -o adapt-t.log
@@ -96,6 +112,13 @@ gcc transframe1.1.c -lm -o transframe1.1
 
 extentsource.2or alphainfluenzavirus influenzaavirus ddbj142.dat > iav.dat
 
+extverlen.1 iav.dat 800 > iav.len.800
+
+extentver.nomemory.1 iav.dat iav.len.800 > iav.800.dat
+
+extseq.1 iav.800.dat > iav.800.seq
+
+elimseqfasstrangenuc.1 iav.800.seq 0.0 > iav.800.nostr.seq
 
 
 adapt-t.log h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0 > h1.19949.sbsnoanc.1.allb.ml.-0.1.5.0.adt
