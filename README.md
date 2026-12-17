@@ -1,8 +1,8 @@
-# Source code for "Detecting natural selection by parsimony method without inferring ancestral sequences in hemagglutinin of influenza A virus A(H1N1)pdm09"
+# Source code for "Co-evolving pairs of complementary nucleotide sequence regions in genomes of _Alphainfluenzavirus influenzae_"
 
 ## Overview
 
-This repository contains C source code used in the study "Detecting natural selection by parsimony method without inferring ancestral sequences in hemagglutinin of influenza A virus A(H1N1)pdm09".
+This repository contains C source code used in the study "Co-evolving pairs of complementary nucleotide sequence regions in genomes of _Alphainfluenzavirus influenzae_".
 
 ## Directory structure
 
