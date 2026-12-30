@@ -114,7 +114,7 @@ extseq.str.iso.1 iav.800.nostr.dat > iav.800.nostr.str.iso.seq
 
 The input and output datasets used in this study are available on Zenodo: 
 
-DOI: https://doi.org/10.5281/zenodo.20932236
+DOI: https://doi.org/10.5281/zenodo.25315450
 
 
 ## Contact
